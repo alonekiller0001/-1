@@ -1,0 +1,25 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Initialize Next.js project",
+			"type": "shell",
+			"command": "npx",
+			"args": [
+				"create-next-app@latest",
+				".",
+				"--typescript",
+				"--tailwind",
+				"--eslint",
+				"--app",
+				"--src-dir",
+				"--import-alias",
+				"@/*",
+				"--use-npm",
+				"--yes"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		}
+	]
+}

@@ -1,4 +1,4 @@
-const localContactNumber = "03490406508";
+const localContactNumber = "03016283827";
 const internationalContactNumber = `+92${localContactNumber.slice(1)}`;
 const whatsappNumber = internationalContactNumber.slice(1);
 
